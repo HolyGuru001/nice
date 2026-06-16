@@ -1,0 +1,117 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    height:100vh;
+    overflow:hidden;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:#020617;
+}
+
+/* NEBULA */
+.nebula{
+    position:absolute;
+    width:1000px;
+    height:1000px;
+    background:radial-gradient(circle,#7c3aed,transparent 60%),
+               radial-gradient(circle,#2563eb,transparent 60%);
+    filter:blur(140px);
+    opacity:.4;
+}
+
+/* CURSOR GLOW */
+.cursor{
+    position:absolute;
+    width:200px;
+    height:200px;
+    background:radial-gradient(circle,rgba(124,58,237,.3),transparent 70%);
+    transform:translate(-50%,-50%);
+    pointer-events:none;
+}
+
+/* CARD */
+.card{
+    position:relative;
+    width:420px;
+    padding:40px;
+    text-align:center;
+
+    background:rgba(255,255,255,.06);
+    backdrop-filter:blur(25px);
+
+    border-radius:25px;
+    border:1px solid rgba(255,255,255,.15);
+
+    box-shadow:0 0 120px rgba(124,58,237,.35);
+
+    transform-style:preserve-3d;
+    transition:transform .1s;
+}
+
+/* RING */
+.ring{
+    position:absolute;
+    width:260px;
+    height:260px;
+    border-radius:50%;
+    border:2px solid rgba(124,58,237,.5);
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%);
+    animation:spin 10s linear infinite;
+}
+
+@keyframes spin{
+    from{transform:translate(-50%,-50%) rotate(0);}
+    to{transform:translate(-50%,-50%) rotate(360deg);}
+}
+
+/* AVATAR */
+.avatar{
+    width:130px;
+    height:130px;
+    border-radius:50%;
+    border:3px solid rgba(255,255,255,.2);
+}
+
+/* NAME */
+.name{
+    font-size:2.5rem;
+    font-weight:800;
+    background:linear-gradient(90deg,#fff,#a78bfa,#60a5fa,#fff);
+    background-size:300%;
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+    animation:text 6s linear infinite;
+}
+
+@keyframes text{
+    0%{background-position:0%;}
+    100%{background-position:300%;}
+}
+
+/* BUTTON */
+.btn{
+    display:inline-block;
+    margin-top:20px;
+    padding:12px 22px;
+
+    background:linear-gradient(90deg,#7c3aed,#2563eb);
+    color:white;
+    text-decoration:none;
+    border-radius:12px;
+
+    animation:pulse 2s infinite;
+}
+
+@keyframes pulse{
+    0%{box-shadow:0 0 10px rgba(124,58,237,.3);}
+    50%{box-shadow:0 0 40px rgba(124,58,237,.8);}
+    100%{box-shadow:0 0 10px rgba(124,58,237,.3);}
+}
